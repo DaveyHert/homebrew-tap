@@ -1,12 +1,10 @@
 # Homebrew tap for Dishylink
 
 ```sh
-brew tap daveyhert/tap
-brew trust --cask daveyhert/tap/dishylink
-brew install --cask dishylink
+brew install --cask daveyhert/tap/dishylink
 ```
 
-Homebrew asks you to trust a cask from any tap outside its own before it will install it.
+Homebrew asks you once to trust the cask, as it does for any tap outside its own.
 
 Updates come through `brew upgrade`. The cask installs the DMG from
 [Dishylink's releases](https://github.com/DaveyHert/Dishylink/releases) and follows each new
