@@ -19,8 +19,7 @@ cask "dishylink" do
 
   app "Dishylink.app"
 
-  # Not notarized yet, so Gatekeeper would block the first launch. This is the
-  # same step the README asks people to run by hand.
+  # Not signed with a Developer ID yet, so Gatekeeper would block the first launch.
   postflight_steps do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Dishylink.app"]
   end
